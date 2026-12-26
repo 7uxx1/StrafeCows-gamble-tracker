@@ -25,4 +25,3 @@ jobs:
           path: |
             donut-tracker/build/libs/*.jar
             !donut-tracker/build/libs/*-sources.jar
-            
